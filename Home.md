@@ -1,7 +1,7 @@
 Welcome to the Cardapio_virtual wiki!
 
 
-*Projeto: Cardápio Virtual
+* Projeto: Cardápio Virtual
 
 * Equipe: Italo Albuquerque (Programador), Henrique Jorge (Programador).
 
