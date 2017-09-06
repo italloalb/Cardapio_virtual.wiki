@@ -1,5 +1,3 @@
-Welcome to the Cardapio_virtual wiki!
-
 ## Projeto: Cardápio Virtual
 
 ## Visão Geral:  
