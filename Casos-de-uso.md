@@ -6,7 +6,7 @@ Na primeira tela vista pelo cliente no terminal de mesa o cliente poderá fazer 
 Após realizar o login no terminal de mesa o cliente terá acesso aos alimentos cadastrados e disponíveis no cardápio virtual onde poderá fazer seu pedido informando o alimento desejado. 
 
 O cliente terá opções para montar seu alimento e fazer seu pedido, como:
-* Adicionar ingredientes opcionais pré cadastrado para o alimento específico selecionado.
+* Adicionar ingredientes opcionais pré cadastrados para o alimento específico selecionado.
 * Remover ingredientes pré cadastrados para o alimento específico selecionado.
 * Informar a quantidade desejada para o alimento especifico selecionado.
 * Informar o modo de preparo opcionais para o alimento específico desejado. Ex: carne mal ou bem passada.
