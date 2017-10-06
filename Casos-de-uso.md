@@ -2,8 +2,16 @@
 ## UC01 - Fazendo Registro/Login
 Na primeira tela vista pelo cliente no terminal de mesa o cliente poderá fazer seu cadastro ou login no sistema do cardápio virtual, o login é necessário dentre outras funções identificar cada cliente e facilitar o processo de pagamento atribuindo cada pedido ao seu respectivo solicitante. O processo de cadastro é feito com o nome do cliente, nome de usuário e o cpf do cliente.
 
-## - Realizando pedido
-Após realizar o login no terminal de mesa o cliente terá acesso aos produtos cadastrados e disponíveis no cardápio virtual onde poderá escolher
+## UC02 - Realizando pedido
+Após realizar o login no terminal de mesa o cliente terá acesso aos alimentos cadastrados e disponíveis no cardápio virtual onde poderá fazer seu pedido informando o alimento desejado. 
+
+O cliente terá opções para montar seu alimento e fazer seu pedido, como:
+* Adicionar ingredientes opcionais pré cadastrado para o alimento específico selecionado.
+* Remover ingredientes pré cadastrados para o alimento específico selecionado.
+* Informar a quantidade desejada para o alimento especifico selecionado.
+* Informar o modo de preparo opcionais para o alimento específico desejado. Ex: carne mal ou bem passada.
+
+
 ### Ator principal:
 Clientes do King's Restaurante.
 ### Pré condições:
