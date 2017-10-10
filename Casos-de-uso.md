@@ -18,11 +18,12 @@ Os dados do pedido serão armazenados no sistema e enviados para preparo, o stat
 ### Cenário de Sucesso Principal:
 
 1. O cliente acessa o terminal localizado em sua mesa e realiza o cadastro ou o login (de acordo com a UC01), e escolhe o alimento desejado no sistema.
-2. O sistema mostra toda a descrição do alimento como: imagens, quantidade, ingredientes que montam o alimento em seu padrão, opcionais e valor.
-3. O cliente preenche todos campos necessários para realizar o pedido do alimento selecionado.
-4. O sistema mostra o resumo do pedido e solicita a confirmação.
-5. O cliente confirma o pedido.
-6. O sistema apresenta o status do preparo do pedido.  
+2. O sistema mostra toda a descrição do alimento como: imagens, quantidade, ingredientes que montam o alimento em seu padrão e valor.
+3. O sistema apresenta também opções para o cliente montar o pedido de acordo com seu gosto, opções como: forma de preparo, e ingredientes opcionais disponíveis para o alimento especifico escolhido.
+4. O cliente preenche todos campos necessários para realizar o pedido do alimento selecionado.
+5. O sistema mostra o resumo do pedido e solicita a confirmação.
+6. O cliente confirma o pedido.
+7. O sistema apresenta o status do preparo do pedido.  
 
 
 
