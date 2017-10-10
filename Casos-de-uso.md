@@ -1,5 +1,7 @@
+## UC00 - Cadastrando produtos
+
 ## UC01 - Fazendo Registro/Login
-Ao sentar-se na mesa,a primeira tela vista pelo cliente no terminal de mesa será a de fazer seu cadastro ou login no sistema do cardápio virtual, o login é necessário dentre outras funções identificar cada cliente e facilitar o processo de pagamento atribuindo cada pedido ao seu respectivo solicitante. O processo de cadastro é feito com o nome do cliente, nome de usuário e o cpf do cliente.
+Ao sentar-se na mesa, a primeira tela vista pelo cliente no terminal de mesa será a de fazer seu cadastro ou login no sistema do cardápio virtual, o login é necessário dentre outras funções identificar cada cliente e facilitar o processo de pagamento atribuindo cada pedido ao seu respectivo solicitante. O processo de cadastro é feito com o nome do cliente, nome de usuário e o cpf do cliente.
 
 ## UC02 - Realizando pedido
 
