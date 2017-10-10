@@ -23,7 +23,15 @@ Os dados do pedido serão armazenados no sistema e enviados para preparo, o stat
 4. O cliente preenche todos campos necessários para realizar o pedido do alimento selecionado.
 5. O sistema mostra o resumo do pedido e solicita a confirmação.
 6. O cliente confirma o pedido.
-7. O sistema apresenta o status do preparo do pedido.  
+7. O sistema apresenta o status do preparo do pedido e o tempo máximo para seu preparo. 
+
+### Fluxos Alternativos: 
+1. A qualquer momento antes que o status do pedido seja "Preparando pedido", o cliente pode cancelar a operação.
+2. O cliente também poderá solicitar o cancelamento do pedido caso o tempo máximo para o seu preparo seja excedido.
+3. O pedido pode ser negado caso falte algum item para seu perfeito preparo.
+3.1 O sistema informa o status negado do pedido para o cliente.
+
+
 
 
 
