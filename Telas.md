@@ -6,4 +6,4 @@
 
 > Telas UC02
 
-<a href="https://ibb.co/gezb8w"><img src="https://preview.ibb.co/dxwOow/Tela_Cardapio01.png" alt="Tela_Cardapio01" border="0"></a><br /><a target='_blank' href='https://pt.imgbb.com/'>upload pic</a><br />
+<a href="https://ibb.co/gezb8w"><img src="https://preview.ibb.co/dxwOow/Tela_Cardapio01.png" alt="Tela_Cardapio01" border="0">
