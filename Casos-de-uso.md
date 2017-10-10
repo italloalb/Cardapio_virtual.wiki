@@ -26,9 +26,10 @@ Os dados do pedido serão armazenados no sistema e enviados para preparo, o stat
 7. O sistema apresenta o status do preparo do pedido e o tempo máximo para seu preparo. 
 
 ### Fluxos Alternativos: 
-1. A qualquer momento antes que o status do pedido seja "Preparando pedido", o cliente pode cancelar a operação.
-2. O cliente também poderá solicitar o cancelamento do pedido caso o tempo máximo para o seu preparo seja excedido.
-3. O pedido pode ser negado caso falte algum item para seu perfeito preparo.
+1. A qualquer momento antes que o status do pedido seja "Preparando pedido" o cliente pode desistir do pedido, cancelar a operação.
+2. A qualquer momento antes que o status do pedido seja "Preparando pedido" o cliente pode altera-lo, editar pedido.
+3. Se o tempo máximo para o preparo do pedido for excedido o cliente terá a opção de cancelar o pedido.
+4. Caso falte algum item para seu perfeito preparo, o pedido será cancelado e informado pelo sistema.
 
 
 
