@@ -16,6 +16,7 @@ Clientes do King's Restaurante.
 Os dados do pedido serão armazenados no sistema e enviados para preparo, o status do pedido ficará em "Aguardando preparo". 
 
 ### Cenário de Sucesso Principal:
+
 1. O cliente acessa o terminal localizado em sua mesa e realiza o cadastro ou o login (de acordo com a UC01), e escolhe o alimento desejado no sistema.
 2. O sistema mostra toda a descrição do alimento como: imagens, quantidade, ingredientes que montam o alimento em seu padrão, opcionais e valor.
 3. O cliente preenche todos campos necessários para realizar o pedido do alimento selecionado.
