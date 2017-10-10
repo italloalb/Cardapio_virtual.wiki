@@ -1,8 +1,6 @@
 ## UC01 - Fazendo Registro/Login
 Ao sentar-se na mesa,a primeira tela vista pelo cliente no terminal de mesa será a de fazer seu cadastro ou login no sistema do cardápio virtual, o login é necessário dentre outras funções identificar cada cliente e facilitar o processo de pagamento atribuindo cada pedido ao seu respectivo solicitante. O processo de cadastro é feito com o nome do cliente, nome de usuário e o cpf do cliente.
 
-
-***
 ## UC02 - Realizando pedido
 
 ### Ator principal:
@@ -32,11 +30,4 @@ Os dados do pedido serão armazenados no sistema e enviados para preparo, o stat
 2. A qualquer momento antes que o status do pedido seja "Preparando pedido" o cliente pode altera-lo, editar pedido.
 3. Se o tempo máximo para o preparo do pedido for excedido o cliente terá a opção de cancelar o pedido.
 4. Caso falte algum item para seu perfeito preparo, o pedido será cancelado e informado pelo sistema.
-
-***
-
-
-
-
-
 
