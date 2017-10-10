@@ -2,26 +2,28 @@
 Ao sentar-se na mesa,a primeira tela vista pelo cliente no terminal de mesa será a de fazer seu cadastro ou login no sistema do cardápio virtual, o login é necessário dentre outras funções identificar cada cliente e facilitar o processo de pagamento atribuindo cada pedido ao seu respectivo solicitante. O processo de cadastro é feito com o nome do cliente, nome de usuário e o cpf do cliente.
 
 ## UC02 - Realizando pedido
-Após realizar o login no terminal de mesa o cliente terá acesso aos alimentos cadastrados e disponíveis no cardápio virtual onde poderá fazer seu pedido informando o alimento desejado.
-
-O cliente terá opções para montar seu alimento e fazer seu pedido, como:
-
-* Adicionar ingredientes opcionais pré cadastrados (de acordo com a UC00) para o alimento específico selecionado.
-* Remover ingredientes pré cadastrados (de acordo com a UC00) para o alimento específico selecionado.
-* Informar a quantidade desejada para o alimento especifico selecionado.
-* Informar o modo de preparo opcionais para o alimento específico desejado. Ex: carne mal ou bem passada.
-
-Após selecionar o alimento desejado preenchendo todos os campos, o cliente envia seu pedido para o preparo e recebe-o na sua mesa.
-
-Após o envio de seu alimento para preparo o cliente poderá observar o status de seu pedido, como o estado atual do seu pedido (Aguardando preparo, Preparando pedido e Pedido pronto), além do tempo decorrido e o tempo máximo para o preparo do alimento.
-
 
 ### Ator principal:
 Clientes do King's Restaurante.
+
 ### Pré condições:
-* Para que um novo cliente possa ter acesso ao sistema e realizar seus pedidos, o sistema de cardápio da sua mesa deve está disponível, não contendo nenhum pedido em aberto.
-* Para fechar seu pedido o cliente precisa solicitar e realizar o pagamento.
+
+*Para que um novo cliente possa ter acesso ao sistema e realizar seus pedidos, o sistema de cardápio da sua mesa deve está disponível, não contendo nenhum pedido em aberto.
+* O cliente deve ser identificado por meio de login.
 * Cada alimento disponível no cardápio virtual deve ser previamente cadastrado de acordo com a UC00 e cada item necessário para a perfeita entrega do alimento está disponível em estoque.
+
+### Garantia de Sucesso(Pós-Condições):
+Os dados do pedido serão armazenados no sistema e enviados para preparo, o status do pedido ficará em "Aguardando preparo". 
+
+### Cenário de Sucesso Principal:
+1. O cliente acessa o terminal localizado em sua mesa e realiza o cadastro ou o login (de acordo com a UC01), e escolhe o alimento desejado no sistema.
+2. O sistema mostra toda a descrição do alimento como: imagens, quantidade, ingredientes que montam o alimento em seu padrão, opcionais e valor.
+3. O cliente preenche todos campos necessários para realizar o pedido do alimento selecionado.
+4. O sistema mostra o resumo do pedido e solicita a confirmação.
+5. O cliente confirma o pedido.
+6. O sistema apresenta o status do preparo do pedido.  
+
+
 
 
 
