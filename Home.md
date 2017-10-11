@@ -23,7 +23,9 @@ O cardápio virtual é um sistema de cardápio no qual o cliente pode solicitar 
 
 ### Telas protótipo do sistema
 
+[Telas Realizando Login / Registro](https://github.com/italloalb/Cardapio_virtual/wiki/Telas-do-sistema#telas-registro-e-login-terminal-de-mesa)
 
+[Telas Realizando Pedido](https://github.com/italloalb/Cardapio_virtual/wiki/Telas-do-sistema#telas-fazendo-pedido-terminal-de-mesa)
 
 
 ## Equipe
