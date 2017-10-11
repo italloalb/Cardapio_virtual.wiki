@@ -1,5 +1,26 @@
 ## UC00 - Cadastrando produtos
 
+### Ator principal:
+Gerente / Proprietário
+
+### Pré condições:
+* Para ter acesso ao sistema de controle de produtos o usuário deve ser identificado por meio de login.
+* O usuário deve ter nível de permissão necessária em seu login para cadastrar produtos.
+
+### Garantia de Sucesso(Pós-Condições):
+Os dados do cadastro do produto serão gravado no banco de dados do sistema apresentando uma mensagem de "Cadastro de produto feito com sucesso".
+
+### Cenário de Sucesso Principal:
+1. O usuário acessa o sistema desktop de cadastro realizando o login.
+2. O usuário seleciona a opção "Cadastrar novo produto".
+3. O sistema mostra todos os requisitos para serem preenchidos para o cadastro do produto.
+4. O usuário preenche todos os campo e confirma o cadastro.
+
+### Fluxos Alternativos:
+1. O usuário tenta cadastrar um produto já existente, bloquear operação e informar ao usuário que aquele produto já está cadastrado.
+2. O usuário não preenche todos os campos obrigatórios para o cadastro do produto, bloquear operação e informar ao usuário que preencha todos os campos.
+3. O usuário não preenche os campos obrigatórios de forma correta, bloquear operação e informar ao usuário a forma correta e solicitar que refaça.
+
 ## UC01 - Fazendo Registro/Login
 Ao sentar-se na mesa, a primeira tela vista pelo cliente no terminal de mesa será a de fazer seu cadastro ou login no sistema do cardápio virtual, o login é necessário dentre outras funções identificar cada cliente e facilitar o processo de pagamento atribuindo cada pedido ao seu respectivo solicitante. O processo de cadastro é feito com o nome do cliente, nome de usuário e o cpf do cliente.
 
