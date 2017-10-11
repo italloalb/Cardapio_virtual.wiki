@@ -13,4 +13,5 @@ O cardápio virtual é um sistema de cardápio no qual o cliente pode solicitar 
 * Usuário: Clientes da King's Restaurante.
 
 ## Índices
+### Casos de uso
 [Casos de Uso](https://github.com/italloalb/Cardapio_virtual/wiki/Casos-de-uso#uc00---cadastrando-produtos)
