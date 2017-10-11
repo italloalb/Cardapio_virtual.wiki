@@ -28,6 +28,7 @@ O cardápio virtual é um sistema de cardápio no qual o cliente pode solicitar 
 * [Telas Realizando Pedido](https://github.com/italloalb/Cardapio_virtual/wiki/Telas-do-sistema#telas-fazendo-pedido-terminal-de-mesa)
 
 ### Visão de negócio
+* [Finalidade Principal](https://github.com/italloalb/Cardapio_virtual/wiki/Vis%C3%A3o-de-Neg%C3%B3cio#finalidade-principal)
 
 
 ### Equipe
