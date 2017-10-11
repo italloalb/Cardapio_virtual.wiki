@@ -4,7 +4,7 @@
 Gerente / Proprietário
 
 ### Pré condições:
-* Para ter acesso ao sistema de controle de produtos o usuário deve ser identificado por meio de login.
+* Para ter acesso ao sistema de controle e cadastro de produtos o usuário deve ser identificado por meio de login.
 * O usuário deve ter nível de permissão necessária em seu login para cadastrar produtos.
 
 ### Garantia de Sucesso(Pós-Condições):
