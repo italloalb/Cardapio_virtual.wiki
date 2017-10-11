@@ -33,3 +33,11 @@ Os dados do pedido serão armazenados no sistema e enviados para preparo, o stat
 3. Se o tempo máximo para o preparo do pedido for excedido o cliente terá a opção de cancelar o pedido.
 4. Caso falte algum item para seu perfeito preparo, o pedido será cancelado e informado pelo sistema.
 
+## UC03 - REALIZANDO PAGAMENTO
+
+### Ator principal:
+Clientes King's Restaurante.
+
+### Ator de suporte:
+Sistema de autorização de pagamento.
+
