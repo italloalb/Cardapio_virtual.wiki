@@ -36,7 +36,8 @@ Os dados do pedido serão armazenados no sistema e enviados para preparo, o stat
 ## UC03 - REALIZANDO PAGAMENTO
 
 ### Ator principal:
-Clientes King's Restaurante.
+* Clientes King's Restaurante;
+* Caixa.
 
 ### Ator de suporte:
 Sistema de autorização de pagamento.
