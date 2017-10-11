@@ -43,31 +43,29 @@ Os dados do pedido serão armazenados no sistema e enviados para preparo, o stat
 Sistema de autorização de pagamento.
 
 ### Pré condições:
-* Cliente deve está em seu login na mesa.
-* Mesa deve possuir pedidos pedidos a pagar.
+* Cliente deve ser identificado por meio de login em sua mesa.
+* Mesa deve possuir pedidos a pagar.
 
 ### Garantia de sucesso(Pós-condições):
-* mesa deve possuir pedidos incluídos pelo UC02 e terem seu "preparo finalizado", ou deve possuir outros produtos incluídos pelo cliente.
+* Pagamento deve ter status "Aprovado" pelo sistema de pagamento ou ser recebido com sucesso pelo caixa.
 
 ### Cenário de Sucesso principal:
-1. Cliente seleciona a opção de pagamento no monitor do cliente;
-2. Monitor mostra os produtos consumidos pelo cliente, valor de cada item, total a pagar e forma de pagamento;
-3. Cliente seleciona a opção de pagamento com cartão;
-4. Cliente escolhe a opção crédito ou débito;
-5. Cliente insere cartão no leitor de cartão;
-6. Cliente digita a senha no leitor de cartão;
-7. Tela do cliente retorna mensagem de pagamento aprovado;
-8. Cliente retira o cartão do leitor;
-9. Tela do cliente apresenta mensagem de pagamento realizado com sucesso.
+1. Cliente solicita o pagamento pelo terminal de mesa.
+2. O sistema mostra os produtos consumidos pelo cliente logado, valor de cada item, total a pagar e solicita a forma de pagamento.
+3. Cliente seleciona a opção de pagamento com cartão.
+4. Cliente escolhe a opção crédito ou débito.
+5. O sistema solicita a inserção do cartão.
+6. Cliente insere cartão no leitor de cartão junto ao terminal de mesa.
+7. Cliente digita a senha.
+8. O sistema retorna mensagem de pagamento aprovado;
+9. Cliente retira o cartão do leitor.
+10. O sistema apresenta mensagem de pagamento realizado com sucesso e libera a mesa.
 
 ### Fluxos alternativos:
-* Se o cliente escolher a opção de pagar com dinheiro, a tela do cliente envia mensagem para o sistema
+1. O cliente escolhe a opção dinheiro como forma de pagamento, a tela do cliente envia mensagem para o sistema
 do caixa, que solicita ao garçom ir a mesa, caixa informa o valor recebido em dinheiro e devolve o troco
 ao cliente, se houver.
-* Se o cliente escolher pagar em dinheiro e cartão, o cliente seleciona a opção débito ou crédito, informa
+2. O cliente escolhe dinheiro e cartão como forma de pagamento, o cliente seleciona a opção débito ou crédito, informa
 o valor que será pago no cartão, insere o cartão, digita a senha, retira o cartão e vai para o fluxo do cenário
 alternativo de pagamento com dinheiro.
-* Se o cartão do cliente não aprovar o pagamento, o cliente pode passar outro cartão ou mudar a forma de pagamento
-para pagar com dinheiro.
-* Se na conferência dos pedidos o cliente identificar itens não consumidos, o sistema do caixa com a autorização
-do gerente retira o item não consumido e envia atualização dos pedidos para tela do cliente.
+3. Caso o pagamento não seja aprovado pelo sistema de autorização de pagamentos, o sistema informa ao cliente e solicita que refaça o pagamento utilizando outro cartão ou outra forma de pagamento.
