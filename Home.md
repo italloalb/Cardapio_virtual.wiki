@@ -17,9 +17,9 @@ O cardápio virtual é um sistema de cardápio no qual o cliente pode solicitar 
 
 ### Diagramas de sequência
 
-[Diagrama UC02](https://github.com/italloalb/Cardapio_virtual/wiki/Diagramas-de-Sequ%C3%AAncia#diagrama-de-sequ%C3%AAncia-uc01---fazendo-pedido)
+[Diagrama de sequência diagrama UC02](https://github.com/italloalb/Cardapio_virtual/wiki/Diagramas-de-Sequ%C3%AAncia#diagrama-de-sequ%C3%AAncia-uc01---fazendo-pedido)
 
-[Diagrama UC03](https://github.com/italloalb/Cardapio_virtual/wiki/Diagramas-de-Sequ%C3%AAncia#diagrama-de-sequ%C3%AAncia-uc02---realizando-pagamento)
+[Diagrama de sequência diagrama UC03](https://github.com/italloalb/Cardapio_virtual/wiki/Diagramas-de-Sequ%C3%AAncia#diagrama-de-sequ%C3%AAncia-uc02---realizando-pagamento)
 
 
 
