@@ -7,25 +7,25 @@ O cardápio virtual é um sistema de cardápio no qual o cliente pode solicitar 
 ## Índices
 
 ### Casos de uso
-[UC00 - Cadastrando Produto](https://github.com/italloalb/Cardapio_virtual/wiki/Casos-de-uso#uc00---cadastrando-produtos)
+* [UC00 - Cadastrando Produto](https://github.com/italloalb/Cardapio_virtual/wiki/Casos-de-uso#uc00---cadastrando-produtos)
 
-[UC01 - Fazendo Login / Registro](https://github.com/italloalb/Cardapio_virtual/wiki/Casos-de-uso#uc01---fazendo-registrologin)
+* [UC01 - Fazendo Login / Registro](https://github.com/italloalb/Cardapio_virtual/wiki/Casos-de-uso#uc01---fazendo-registrologin)
 
-[UC02 - Realizando Pedido](https://github.com/italloalb/Cardapio_virtual/wiki/Casos-de-uso#uc02---realizando-pedido)
+* [UC02 - Realizando Pedido](https://github.com/italloalb/Cardapio_virtual/wiki/Casos-de-uso#uc02---realizando-pedido)
 
-[UC03 - Realizando Pagamento](https://github.com/italloalb/Cardapio_virtual/wiki/Casos-de-uso#uc03---realizando-pagamento)
+* [UC03 - Realizando Pagamento](https://github.com/italloalb/Cardapio_virtual/wiki/Casos-de-uso#uc03---realizando-pagamento)
 
 ### Diagramas de sequência
 
-[Diagrama de sequência diagrama UC02](https://github.com/italloalb/Cardapio_virtual/wiki/Diagramas-de-Sequ%C3%AAncia#diagrama-de-sequ%C3%AAncia-uc01---fazendo-pedido)
+* [Diagrama de sequência diagrama UC02](https://github.com/italloalb/Cardapio_virtual/wiki/Diagramas-de-Sequ%C3%AAncia#diagrama-de-sequ%C3%AAncia-uc01---fazendo-pedido)
 
-[Diagrama de sequência diagrama UC03](https://github.com/italloalb/Cardapio_virtual/wiki/Diagramas-de-Sequ%C3%AAncia#diagrama-de-sequ%C3%AAncia-uc02---realizando-pagamento)
+*[Diagrama de sequência diagrama UC03](https://github.com/italloalb/Cardapio_virtual/wiki/Diagramas-de-Sequ%C3%AAncia#diagrama-de-sequ%C3%AAncia-uc02---realizando-pagamento)
 
 ### Telas protótipo do sistema
 
-[Telas Realizando Login / Registro](https://github.com/italloalb/Cardapio_virtual/wiki/Telas-do-sistema#telas-registro-e-login-terminal-de-mesa)
+* [Telas Realizando Login / Registro](https://github.com/italloalb/Cardapio_virtual/wiki/Telas-do-sistema#telas-registro-e-login-terminal-de-mesa)
 
-[Telas Realizando Pedido](https://github.com/italloalb/Cardapio_virtual/wiki/Telas-do-sistema#telas-fazendo-pedido-terminal-de-mesa)
+* [Telas Realizando Pedido](https://github.com/italloalb/Cardapio_virtual/wiki/Telas-do-sistema#telas-fazendo-pedido-terminal-de-mesa)
 
 
 ### Equipe
