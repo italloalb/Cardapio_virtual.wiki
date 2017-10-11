@@ -14,4 +14,4 @@ O cardápio virtual é um sistema de cardápio no qual o cliente pode solicitar 
 
 ## Índices
 ### Casos de uso
-[Casos de Uso](https://github.com/italloalb/Cardapio_virtual/wiki/Casos-de-uso#uc00---cadastrando-produtos)
+[UC00 - Cadastrando Produto](https://github.com/italloalb/Cardapio_virtual/wiki/Casos-de-uso#uc00---cadastrando-produtos)
