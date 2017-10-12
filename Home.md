@@ -33,7 +33,7 @@ O cardápio virtual é um sistema de cardápio no qual o cliente pode solicitar 
 
 ### Equipe
 
-* Equipe: Italo Albuquerque (Programador), Higor(Programador), Daniel(Programador).
+* Equipe: Italo Albuquerque (Desenvolvedor), Higor(Desenvolvedor), Daniel(Desenvolvedor).
 
 * Cliente: Fernando Borges (King's Restaurante).
 
