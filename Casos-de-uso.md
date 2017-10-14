@@ -90,3 +90,27 @@ ao cliente, se houver.
 o valor que será pago no cartão, insere o cartão, digita a senha, retira o cartão e vai para o fluxo do cenário
 alternativo de pagamento com dinheiro.
 3. Caso o pagamento não seja aprovado pelo sistema de autorização de pagamentos, o sistema informa ao cliente e solicita que refaça o pagamento utilizando outro cartão ou outra forma de pagamento.
+
+## UC - 004 Processando pedido
+
+### Ator principal:
+Cozinheiro.
+
+### Pré-condições: 
+* pedido deve ter sido realizado pelo cliente;
+* cozinha deve conter os ingredientes para preparação do prato.
+
+### Cenário de Sucesso principal:
+
+1. Terminal cozinha recebe o pedido;
+2. Pedido chega ao primeiro lugar da fila, é marcado o início do preparo;
+3. Aviso no terminal do cliente que seu pedido foi iniciado;
+4. Cozinheiro marca a finalização do preparo;
+5. Terminal da cozinha avisa ao sistema do caixa que o pedido está pronto;
+6. Terminal do cliente sinaliza que seu pedido está concluído;
+7. Garçom leva o pedido para o cliente.
+
+### Fluxo alternativo:
+
+1. Se no momento do preparo faltar algum ingrediente para preparo do pedido, cliente é avisado e pode escolher
+outro prato ou adicionar ou substituir o ingrediente que faltou.
