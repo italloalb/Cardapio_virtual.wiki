@@ -1,0 +1,1 @@
+<a href="https://ibb.co/h0qZ0b"><img src="https://preview.ibb.co/i9HE0b/modelo_de_dominio.png" alt="modelo_de_dominio" border="0"></a><br /><a target='_blank' href='https://pt.imgbb.com/'>upload image</a>
