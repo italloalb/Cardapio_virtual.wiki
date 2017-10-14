@@ -1,0 +1,1 @@
+![](<a href="https://ibb.co/ihZNmG"><img src="https://thumb.ibb.co/ihZNmG/diag_comunicacao_pagamento.png" alt="diag_comunicacao_pagamento" border="0"></a>)
