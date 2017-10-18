@@ -15,7 +15,7 @@ O cardápio virtual é um sistema de cardápio no qual o cliente pode solicitar 
 
 * [UC03 - Realizando Pagamento](https://github.com/italloalb/Cardapio_virtual/wiki/Casos-de-uso#uc03---realizando-pagamento)
 
-* [UC04 - Processando Pedido ](https://github.com/italloalb/Cardapio_virtual/wiki/Casos-de-uso#uc03---realizando-pagamento)
+* [UC04 - Processando Pedido ](https://github.com/italloalb/Cardapio_virtual/wiki/Casos-de-uso#uc---004-processando-pedido)
 
 ### Diagramas de sequência
 
